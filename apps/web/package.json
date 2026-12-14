@@ -26,7 +26,7 @@
     "@angular/service-worker": "22.3.0",
     "@genialtanken/contracts": "workspace:*",
     "leaflet": "1.9.4",
-    "leaflet.markercluster": "1.5.3",
+    "leaflet.markercluster": "2.0.0",
     "rxjs": "7.8.2",
     "tslib": "2.9.1"
   },
